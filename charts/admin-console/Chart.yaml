@@ -1,6 +1,6 @@
 apiVersion: v2
 name: admin-console
-version: 1.0.38
+version: 1.0.39
 appVersion: 1.4.4
 description: BrightMove admin console for billing.
 type: application
