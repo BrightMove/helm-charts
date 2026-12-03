@@ -252,6 +252,28 @@ entries:
   - annotations:
       created: 09/28/2022
     apiVersion: v2
+    appVersion: 1.4.5
+    created: "2026-12-03T04:00:27.190620757Z"
+    description: BrightMove admin console for billing.
+    digest: c2257b78006c9f4629ea6c617e9130c363ab8aaf12811551aa80a55c33f320ab
+    icon: https://bm-helm.s3.amazonaws.com/icons/admin-console-logo.png
+    keywords:
+    - brightmove
+    - admin
+    - billing
+    maintainers:
+    - email: dwebb@brightmove.com
+      name: David Webb
+    name: admin-console
+    sources:
+    - https://github.com/BrightMove/brightmove-billing-engine.git
+    type: application
+    urls:
+    - https://github.com/BrightMove/helm-charts/releases/download/admin-console-1.0.40/admin-console-1.0.40.tgz
+    version: 1.0.40
+  - annotations:
+      created: 09/28/2022
+    apiVersion: v2
     appVersion: 1.4.4
     created: "2026-12-02T19:35:12.719495652Z"
     description: BrightMove admin console for billing.
@@ -21161,4 +21183,4 @@ entries:
     urls:
     - https://github.com/BrightMove/helm-charts/releases/download/wiz-ai-customer-360-1.0.0/wiz-ai-customer-360-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-02T19:35:12.727482278Z"
+generated: "2026-12-03T04:00:27.196318212Z"
