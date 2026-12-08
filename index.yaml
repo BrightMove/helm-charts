@@ -12058,6 +12058,29 @@ entries:
   - annotations:
       created: 04/13/2023
     apiVersion: v2
+    appVersion: 2026.10.4.317
+    created: "2026-12-08T04:35:47.444670852Z"
+    description: BrightMove AX Legacy Application.
+    digest: 803c92c6859e8a43aa98696ec7131b4e2e314f18daaca0360aebedafd1a3b41d
+    icon: https://bm-helm.s3.amazonaws.com/icons/brightmove-icon.png
+    keywords:
+    - brightmove
+    - ax
+    - applicant
+    - portal
+    maintainers:
+    - email: dwebb@brightmove.com
+      name: David Webb
+    name: brightmove-ax-legacy
+    sources:
+    - https://github.com/BrightMove/brightmove-ax.git
+    type: application
+    urls:
+    - https://github.com/BrightMove/helm-charts/releases/download/brightmove-ax-legacy-1.0.74/brightmove-ax-legacy-1.0.74.tgz
+    version: 1.0.74
+  - annotations:
+      created: 04/13/2023
+    apiVersion: v2
     appVersion: 2026.10.3.314
     created: "2026-11-19T18:40:04.57048118Z"
     description: BrightMove AX Legacy Application.
@@ -13937,6 +13960,31 @@ entries:
       created: 05/17/2023
     apiVersion: v2
     appVersion: qa
+    created: "2026-12-08T04:35:47.732162828Z"
+    description: BrightMove AX Legacy Application.
+    digest: 8dc877d97a8b18ad32083f0fca41aec930d714e9794eb3a1f8ab65521633528d
+    icon: https://bm-helm.s3.amazonaws.com/icons/brightmove-icon.png
+    keywords:
+    - brightmove
+    - ax
+    - applicant
+    - portal
+    maintainers:
+    - email: dwebb@brightmove.com
+      name: David Webb
+    - email: kayla.jones@brightmove.com
+      name: Kayla Jones
+    name: brightmove-ax-legacy-qa
+    sources:
+    - https://github.com/BrightMove/brightmove-ax.git
+    type: application
+    urls:
+    - https://github.com/BrightMove/helm-charts/releases/download/brightmove-ax-legacy-qa-1.0.11/brightmove-ax-legacy-qa-1.0.11.tgz
+    version: 1.0.11
+  - annotations:
+      created: 05/17/2023
+    apiVersion: v2
+    appVersion: qa
     created: "2026-11-19T06:16:54.942093918Z"
     description: BrightMove AX Legacy Application.
     digest: e45ade144bd3c85283d007dc1485df34cd7dfd85bb4186a8804308e5e4769f28
@@ -14209,6 +14257,31 @@ entries:
     - https://github.com/BrightMove/helm-charts/releases/download/brightmove-ax-legacy-qa-1.0.0/brightmove-ax-legacy-qa-1.0.0.tgz
     version: 1.0.0
   brightmove-ax-legacy-stage:
+  - annotations:
+      created: 05/17/2023
+    apiVersion: v2
+    appVersion: stage
+    created: "2026-12-08T04:35:48.005797021Z"
+    description: BrightMove AX Legacy Application.
+    digest: 7b7a83e840ded69e26ac640f0bce3db6fc20f9873c597e91e0d915d9024c989c
+    icon: https://bm-helm.s3.amazonaws.com/icons/brightmove-icon.png
+    keywords:
+    - brightmove
+    - ax
+    - applicant
+    - portal
+    maintainers:
+    - email: dwebb@brightmove.com
+      name: David Webb
+    - email: kayla.jones@brightmove.com
+      name: Kayla Jones
+    name: brightmove-ax-legacy-stage
+    sources:
+    - https://github.com/BrightMove/brightmove-ax.git
+    type: application
+    urls:
+    - https://github.com/BrightMove/helm-charts/releases/download/brightmove-ax-legacy-stage-1.0.11/brightmove-ax-legacy-stage-1.0.11.tgz
+    version: 1.0.11
   - annotations:
       created: 05/17/2023
     apiVersion: v2
@@ -21183,4 +21256,4 @@ entries:
     urls:
     - https://github.com/BrightMove/helm-charts/releases/download/wiz-ai-customer-360-1.0.0/wiz-ai-customer-360-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-03T04:00:27.196318212Z"
+generated: "2026-12-08T04:35:48.008964067Z"
