@@ -83,6 +83,7 @@ spec:
                 -DVALIDATION_QUERY="{{ .Values.validationQuery }}"
                 -DXA_DS_TYPE={{ .Values.xaDsType }}
                 -DXA_DS_FACTORY={{ .Values.xaDsFactory }}
+                -Dcors.allowed-origins={{ .Values.corsAllowedOrigins | default "" }}
                 -Xms{{ .Values.jvmHeapInit | default "256m" }}
                 -Xmx{{ .Values.jvmHeapMax | default "256m" }}
                 -Xrs
