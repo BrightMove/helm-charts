@@ -3933,6 +3933,27 @@ entries:
   - annotations:
       created: 03/24/2023
     apiVersion: v2
+    appVersion: 2026.15.1.1687
+    created: "2026-12-08T05:17:12.133455684Z"
+    description: BrightMove ATS Application.
+    digest: 2e6dc852d4486c4fa4ae2a9b8e8cafcc022a6e540034d9031f75c65211509335
+    icon: https://bm-helm.s3.amazonaws.com/icons/brightmove-icon.png
+    keywords:
+    - brightmove
+    - ats
+    maintainers:
+    - email: dwebb@brightmove.com
+      name: David Webb
+    name: brightmove-ats
+    sources:
+    - https://github.com/BrightMove/brightmove-ats.git
+    type: application
+    urls:
+    - https://github.com/BrightMove/helm-charts/releases/download/brightmove-ats-1.0.274/brightmove-ats-1.0.274.tgz
+    version: 1.0.274
+  - annotations:
+      created: 03/24/2023
+    apiVersion: v2
     appVersion: 2026.15.0.1683
     created: "2026-12-02T15:44:35.901861511Z"
     description: BrightMove ATS Application.
@@ -21256,4 +21277,4 @@ entries:
     urls:
     - https://github.com/BrightMove/helm-charts/releases/download/wiz-ai-customer-360-1.0.0/wiz-ai-customer-360-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-08T04:35:48.008964067Z"
+generated: "2026-12-08T05:17:12.137149602Z"
