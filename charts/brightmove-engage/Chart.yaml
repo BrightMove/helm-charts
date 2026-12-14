@@ -1,7 +1,7 @@
 apiVersion: v2
 name: brightmove-engage
-version: 1.0.17
-appVersion: 2026.11.0.16
+version: 1.0.18
+appVersion: 2026.12.0.17
 description: BrightMove Engage Application.
 type: application
 icon: https://bm-helm.s3.amazonaws.com/icons/brightmove-icon.png
