@@ -21,6 +21,21 @@ data:
   RABBITMQ_VHOST: {{ . | quote }}
   {{- end }}
   AWS_REGION: {{ .Values.config.awsRegion | quote }}
+  {{- with .Values.config.testVideoS3Bucket }}
+  TEST_VIDEO_S3_BUCKET: {{ . | quote }}
+  {{- end }}
+  {{- with .Values.config.testVideoS3Region }}
+  TEST_VIDEO_S3_REGION: {{ . | quote }}
+  {{- end }}
+  {{- with .Values.config.testVideoS3KeyPrefix }}
+  TEST_VIDEO_S3_KEY_PREFIX: {{ . | quote }}
+  {{- end }}
+  {{- with .Values.config.testVideoRetentionDays }}
+  TEST_VIDEO_RETENTION_DAYS: {{ . | quote }}
+  {{- end }}
+  {{- with .Values.config.testVideoLinkBaseUrl }}
+  TEST_VIDEO_LINK_BASE_URL: {{ . | quote }}
+  {{- end }}
   ENGINE_PREFERENCE_ORDER: {{ .Values.config.enginePreferenceOrder | quote }}
   DIGEST_HOUR: {{ .Values.config.digestHour | quote }}
   MONTHLY_DIGEST_DAY: {{ .Values.config.monthlyDigestDay | quote }}

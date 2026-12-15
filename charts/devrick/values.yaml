@@ -109,6 +109,12 @@ rabbitmq:
 
 config:
   awsRegion: us-east-1
+  # Testing-video bucket (all optional; an empty bucket means videos go to the verification repo instead).
+  testVideoS3Bucket: ""
+  testVideoS3Region: ""          # empty = awsRegion
+  testVideoS3KeyPrefix: ""
+  testVideoRetentionDays: ""     # empty = 180; MUST equal the bucket lifecycle rule (see infra/README.md in the devrick repo)
+  testVideoLinkBaseUrl: ""       # https://videos.example.com : the link is this plus the object key
   sqsIngestQueueUrl: ""          # coordinator ingest queue (the ingress Lambdas write here)
   jiraBaseUrl: ""                # https://yourcompany.atlassian.net
   jiraEngineeringPlanFieldId: "" # custom field id for the Engineering Plan
@@ -141,6 +147,10 @@ secrets:
       JIRA_API_EMAIL: ""
       JIRA_API_TOKEN: ""
       SLACK_BOT_TOKEN: ""
+      INTERCOM_TOKEN: ""          # article drafting (Articles tickets)
+      COURTNEY_INTERCOM_ID: ""    # Intercom admin id that authors article drafts
+      DATA_DOG_API_KEY: ""        # read-only Datadog RUM analysis (hypothesis and post-mortem)
+      DATA_DOG_APPLICATION_KEY: ""
   # MCP servers config for the engine (how `claude -p` reads Jira/Confluence). The long-lived nodes
   # configure this by hand in ~/.claude.json; a fresh pod has nothing, so supply the JSON here
   # (it is passed to `claude --mcp-config`). Either paste it as a string, or point existingSecret at
@@ -156,3 +166,5 @@ secrets:
       CLAUDE_CODE_OAUTH_TOKEN: ""
       GH_TOKEN: ""        # git push + gh CLI (the devrick-smart account's PAT: repo, workflow)
       CURSOR_API_KEY: "" # optional: the Cursor failover engine
+      CODER_AWS_ACCESS_KEY_ID: ""      # put-only credentials for the testing-video bucket (optional, workers only)
+      CODER_AWS_SECRET_ACCESS_KEY: ""
